@@ -1,6 +1,7 @@
 /* eslint-disable react/no-unescaped-entities */
 import React from 'react';
 import styled from 'styled-components';
+import DongDongPark from './DongDongPark';
 const Wrapper = styled.footer`
   padding-top: 4rem;
   background: rgba(22, 22, 22, 0.2);
@@ -54,6 +55,11 @@ const Wrapper = styled.footer`
         color: #ddd;
       }
     }
+    .ddp {
+      flex-shrink: 0;
+      flex-wrap: nowrap;
+      white-space: nowrap;
+    }
   }
 `;
 export default function Footer({ arts }) {
@@ -75,6 +81,7 @@ export default function Footer({ arts }) {
         <i></i>
       </div>
       <div className="copyright">
+        <DongDongPark lang="en" className="ddp" />
         <span>
           By <a href="//blog.yangerxiao.com">Tristan Yang</a> © 2018
         </span>
